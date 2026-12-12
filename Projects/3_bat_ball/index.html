@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <title>Cricket Game</title>
+   <link rel="stylesheet" href="style.css">
+   <!-- <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css" rel="stylesheet"> -->
+   <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="flex justify-center items-center h-screen">
+   <div>
+   <h1 class="text-green-500 text-xl text-center pb-3">A Cricket Game</h1>
+   <div> 
+
+   <button class="border-2 border-solid border-black px-2 py-2" onclick="
+      alert('You choose Bat');
+      let randomNumber = Math.random() * 3;
+      let computerChose;
+      if (randomNumber > 0 && randomNumber <= 1) {
+         computerChose = 'Bat';
+      } else if (randomNumber > 1 && randomNumber <= 2) {
+         computerChose = 'Ball';
+      } else {
+         computerChose = 'Wicket';
+      }
+      alert(`Computer chose ${computerChose}`);
+
+      let resultMsg;
+      if (computerChose === 'Ball') {
+         resultMsg = 'You won.';
+      } else if (computerChose === 'Bat') {
+         resultMsg = 'Tie.';
+      } else { 
+         resultMsg = 'Computer won.';
+      }
+      alert(`${resultMsg}`);
+   ">Bat</button>
+
+
+
+   <button class="border-2 border-solid border-black px-2 py-2" onclick="
+      alert('You choose Ball');
+       randomNumber = Math.random() * 3;
+      //  computerChose;
+      if (randomNumber > 0 && randomNumber <= 1) {
+         computerChose = 'Bat';
+      } else if (randomNumber > 1 && randomNumber <= 2) {
+         computerChose = 'Ball';
+      } else {
+         computerChose = 'Wicket';
+      }
+       alert(`Computer chose ${computerChose}`);
+
+      //  resultMsg;
+      if (computerChose === 'Ball') {
+         resultMsg = 'Tie.';
+      } else if (computerChose === 'Bat') {
+         resultMsg = 'Computer won.';
+      } else { 
+         resultMsg = 'You won.';
+      }
+      alert(`${resultMsg}`);
+   ">Ball</button>
+
+
+
+   <button class="border-2 border-solid border-black px-2 py-2" onclick="
+      alert('You choose Wicket');
+       randomNumber = Math.random() * 3;
+      //  computerChose;
+      if (randomNumber > 0 && randomNumber <= 1) {
+         computerChose = 'Bat';
+      } else if (randomNumber > 1 && randomNumber <= 2) {
+         computerChose = 'Ball';
+      } else {
+         computerChose = 'Wicket';
+      }
+      alert(`Computer chose ${computerChose}`);
+
+      //  resultMsg;
+      if (computerChose === 'Ball') {
+         resultMsg = 'Computer won.';
+      } else if (computerChose === 'Bat') {
+         resultMsg = 'You won.';
+      } else { 
+         resultMsg = 'Tie.';
+      }
+      alert(`${resultMsg}`);
+   ">Wicket</button>
+   </div>
+</div>
+<!-- <script src="script.js"></script> -->
+</body>
+
+</html>
